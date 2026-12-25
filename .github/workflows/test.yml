@@ -1,0 +1,16 @@
+name: test
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.13", cache: pip }
+      - uses: actions/setup-node@v5
+        with: { node-version: 24 }
+      - run: pip install -r requirements.txt
+      - run: python sources/build.py
+      - name: Pliki w repozytorium zgadzają się z listą
+        run: git diff --exit-code -- fonts/Wodolej-Regular.ttf demo/zwroty.js
+      - run: python -m pytest -q
