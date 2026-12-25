@@ -17,4 +17,5 @@ Lazy, not negligent: trust-boundary validation, data-loss handling, security, an
 - Zwrot trafia na listę, gdy ma policzoną częstość u AI i u ludzi. Czerwony: ostrożny iloraz co najmniej 15 i u ludzi najwyżej 2 na milion słów, żółty od 6, niebieski od 3. Przeczucie nie wystarcza: „nie tylko…, ale także” wypadło, bo ludzie używają go prawie tak samo często.
 - Zbiór B Śmigla i `tests/nowe-modele.jsonl` służą tylko do testu. Nie dobierasz do nich zwrotów ani poziomów.
 - Po zmianie: `python sources/build.py`, `python -m pytest`, `python tests/benchmark.py` i nowe liczby w README.
+- Strona to `index.html` i `strona/`. Nic nie wysyła na zewnątrz (pilnuje tego Content-Security-Policy), a wklejony HTML przepisuje od zera funkcja `oczysc` w `strona/edytor.js`.
 - Zbiorów tekstów nie wrzucasz do repozytorium.

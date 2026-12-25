@@ -19,7 +19,7 @@ Kolor to podpowiedź, co przeczytać jeszcze raz. Nie jest dowodem, że tekst na
 
 ## Jak używać
 
-**Bez instalacji:** wejdź na [julekwinn.github.io/wodolej](https://julekwinn.github.io/wodolej/) i wklej tekst. Zostaje w przeglądarce, nic nie jest wysyłane. Po najechaniu na zwrot widać, jak często używają go AI i ludzie.
+**Bez instalacji:** wejdź na [julekwinn.github.io/wodolej](https://julekwinn.github.io/wodolej/) i wklej tekst, na przykład odpowiedź z czata. Pogrubienia, nagłówki, listy i tabele zostaną. Tekst nie opuszcza przeglądarki. Po najechaniu na zwrot widać, ile razy częściej używa go AI.
 
 **W innych programach:** otwórz [Wodolej-Regular.ttf](fonts/Wodolej-Regular.ttf), kliknij „Zainstaluj” i wybierz dla tekstu czcionkę Wodolej.
 
@@ -104,4 +104,4 @@ Nowy zwrot to jeden wiersz w `sources/zwroty.tsv`. Zapis `(a|b)` oznacza wybór,
 
 ## Licencja
 
-[SIL Open Font License 1.1](OFL.txt). Litery pochodzą z kroju [Space Grotesk](https://github.com/floriankarsten/space-grotesk) Floriana Karstena. Pomysł czcionki, która podkreśla zwroty AI, pochodzi z angielskiej [Slop Sans](https://github.com/context-dot-dev/slopsans) Michaela Ryaboya; kod i lista są nasze.
+[SIL Open Font License 1.1](OFL.txt). Litery pochodzą z kroju [Space Grotesk](https://github.com/floriankarsten/space-grotesk) Floriana Karstena. Pomysł czcionki, która podkreśla zwroty AI, pochodzi z angielskiej [Slop Sans](https://github.com/context-dot-dev/slopsans) Michaela Ryaboya; kod i lista są nasze. Strona zamienia Markdown na zwykłe formatowanie biblioteką [marked](https://github.com/markedjs/marked) (licencja MIT).
