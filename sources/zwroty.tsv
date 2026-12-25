@@ -1,0 +1,234 @@
+poziom	grupa	zwrot	AI	ludzie
+0	wyjątki	***		
+3	rozmowa z czatem	jako (model językowy|model języka|asystent AI|asystent językowy|asystent wirtualny|sztuczna inteligencja|AI)	203	0
+3	rozmowa z czatem	jeśli chcesz, mogę	109	0
+3	rozmowa z czatem	jeśli (chcesz|potrzebujesz|wolisz|podasz|masz|chciałbyś|chciałabyś|interesuje Cię) … , (mogę|daj znać|daj mi znać|chętnie|śmiało|napisz|podaj|pomogę|przygotuję)	104	1
+3	rozmowa z czatem	mogę [też |również |jednak ](Ci|Tobie) [też |również |dziś |dzisiaj ](pomóc|podać|przygotować|zaproponować|podpowiedzieć|doradzić|pokazać|wyjaśnić)	104	0
+3	rozmowa z czatem	przepraszam za [to |wcześniejsz(e|y|ą) |poprzedni(e|ą|) |wszelkie |moją ](zamieszanie|pomyłkę|nieporozumienie|błąd|niedogodności|nieścisłość|niejasność)	88	0
+3	rozmowa z czatem	poniżej (przedstawiam|przygotowałem|przygotowałam|znajdziesz|zamieszczam|podaję|prezentuję|opisuję|proponuję|rozpisuję) (kilka|gotowy|propozycję|propozycje|szkic|listę|podsumowanie|tekst|opis|przykładowy|przykładową|przykładowe|szczegółowy|szczegółową|szczegółowe|kompletny|krótki|krótką|plan|porównanie|zestawienie|kompleksowy|najważniejsze|kluczowe|przykład|przykłady|wersję|prosty|kroki|instrukcję|analizę|kod)	75	1
+3	rozmowa z czatem	w czym mogę [Ci |dzisiaj |dziś |jeszcze ]pomóc	74	0
+3	rozmowa z czatem	poniżej przedstawiam	70	1
+3	rozmowa z czatem	(czy |)(chcesz|chciałbyś|chciałabyś|wolisz), (żebym|abym|bym)	65	1
+3	rozmowa z czatem	(chętnie|z przyjemnością) [Ci |też |również ](pomogę|odpowiem|przygotuję|napiszę|wyjaśnię|doradzę|rozwinę|podpowiem|stworzę|przedstawię|podzielę się|dostosuję)	57	1
+3	rozmowa z czatem	(oczywiście|jasne|pewnie|świetnie|super|rozumiem|absolutnie|z przyjemnością|z pewnością|dziękuję)! (oto|poniżej|chętnie|jeśli|jak|mogę|w)	56	0
+3	rozmowa z czatem	niestety, (jako|nie mogę|nie mam|nie jestem|nie posiadam)	55	0
+3	rozmowa z czatem	przepraszam, ale (nie|jako|nie mogę|nie jestem)	54	0
+3	rozmowa z czatem	(oczywiście|jasne|pewnie), (oto|chętnie|mogę|poniżej|z przyjemnością|pomogę)	54	0
+3	rozmowa z czatem	nie posiadam (informacji|zdolności|dostępu|wiedzy|możliwości|osobistych|emocji|uczuć|danych|własnych|świadomości)	50	0
+3	rozmowa z czatem	jak mogę Ci [dzisiaj |dziś ]pomóc	37	0
+3	rozmowa z czatem	nie mogę (udzielić|podać|dostarczyć|pomóc|wygenerować|spełnić|stworzyć|przeglądać|zweryfikować)	34	0
+3	rozmowa z czatem	jestem (modelem językowym|modelem AI|sztuczną inteligencją|asystentem AI|asystentem wirtualnym|dużym modelem)	33	0
+3	rozmowa z czatem	mam nadzieję, że (to|ta|te|ten|powyższe|moja|pomogłem|pomogłam|udało się|teraz) (pomoże|pomogło|pomaga|wyjaśnia|wyjaśniło|pomogą|informacje|informacja|odpowiedź|wyjaśnienie|wskazówki|lista|plan|przepis|tekst|opis|historia|wiersz|przykład|przykłady|propozycje|rozwiązanie|kod|Ci|jest|było|spełnia)	31	0
+3	rozmowa z czatem	(świetne|bardzo dobre|doskonałe|ciekawe|znakomite|dobre|to świetne|to bardzo dobre|to doskonałe|to bardzo ciekawe) pytanie(!|.| –|,)	26	1
+3	rozmowa z czatem	[jestem ](tutaj|tu), (aby|żeby|by) [Ci ]pomóc	17	0
+3	rozmowa z czatem	śmiało (pytaj|pisz|zadawaj|zapytaj)	13	0
+3	rozmowa z czatem	nie wahaj się (pytać|zapytać|skontaktować|napisać|zadać|dać|poprosić|odezwać)	9	0
+3	ślady po kopiowaniu	**	1175	25
+3	ślady po kopiowaniu	##	689	1
+3	ślady po kopiowaniu	---	486	5
+3	ślady po kopiowaniu	```	147	0
+3	ślady po kopiowaniu	\[(Twoje|Twój|Twoja|Imię|Nazwisko|Nazwa|Data|Numer|Adres|Wpisz|Wstaw|Podaj|Uzupełnij|Dodaj|Miejscowość|Miasto|Miejsce|Stanowisko|Kwota|Telefon|E-mail|Godzina|Podpis|Tytuł|Tu wpisz|Opcjonalnie) … \]	68	0
+3	ślady po kopiowaniu	\[(Twoje imię|Twoje imię i nazwisko|Imię|Imię i nazwisko|Nazwisko|Nazwa firmy|Nazwa|Data|Miejscowość|Miasto|Miejsce|Stanowisko|Kwota|Firma|Telefon|Numer telefonu|E-mail|Adres|Adres e-mail|Godzina|Podpis|Imię odbiorcy|Twój adres|Twój numer telefonu|Twój e-mail|Termin|Liczba|Produkt|Temat|Rok|Dzień)\]	63	0
+3	ślady po kopiowaniu	\u202f	20	0
+3	ślady po kopiowaniu	turn0search		
+3	ślady po kopiowaniu	turn0news		
+3	ślady po kopiowaniu	turn0view		
+3	ślady po kopiowaniu	citeturn		
+3	ślady po kopiowaniu	contentReference		
+3	ślady po kopiowaniu	oaicite		
+3	ślady po kopiowaniu	utm_source=chatgpt.com		
+3	ślady po kopiowaniu	utm_source=openai		
+3	ślady po kopiowaniu	utm_source=perplexity		
+3	ślady po kopiowaniu	utm_source=copilot.com		
+3	ślady po kopiowaniu	grok_card		
+3	ślady po kopiowaniu	referrer=grok.com		
+3	ślady po kopiowaniu	attributableIndex		
+3	ślady po kopiowaniu	\[cite		
+3	ślady po kopiowaniu	†source		
+3	ślady po kopiowaniu	INSERT_		
+3	ślady po kopiowaniu	<think>		
+3	zwroty	(jest|są) kluczow(e|a|y) (dla|w|do|, aby)	120	1
+3	zwroty	[wielu |kilku |różnych ]czynników, (takich jak|w tym)	105	1
+3	zwroty	lepsze(go|) (zrozumienie|zrozumienia|zarządzanie|zarządzania)	50	1
+3	zwroty	skup się na	35	1
+3	zwroty	(kilka|kilku) kluczowych	34	1
+3	zwroty	różnić się w zależności od	28	1
+3	zwroty	co jest kluczowe	24	0
+3	zwroty	skonsultowanie się z (lekarzem|prawnikiem|specjalistą|ekspertem|doradcą|profesjonalistą)	13	0
+3	zwroty	(regularn)(e|a|ie|y|ą) (monitorowanie|monitoruj|aktualizuj|aktualizowanie|sprawdzaj|testuj|przeglądaj)	12	0
+3	zwroty	bądź cierpliw(y|a)	8	0
+2	rozmowa z czatem	oto (kilka|kluczowe|lista|moja|moje|kroki|najważniejsze|główne|najlepsze|plan|porównanie|tłumaczenie|analiza|wyjaśnienie|odpowiedź|podsumowanie|kod|tekst|parę|niektóre|tabela|artykuł|wersja|opis|historia|krok po kroku|jak to|pięć|trzy|dziesięć|10|5|3|kolejne|dodatkowe)	313	16
+2	rozmowa z czatem	mogę [też |również |także |jednak ](pomóc|podać|przygotować|zaproponować|stworzyć|napisać|dodać|dostosować|rozpisać|rozwinąć|dostarczyć|wygenerować|przedstawić|skrócić|przerobić)	195	4
+2	rozmowa z czatem	oto (propozycja|propozycje|przykład|przykłady|przykładowy|przykładowa|przykładowe|szczegółowy|szczegółowa|szczegółowe|krótka|krótki|kompletny|kompletna|gotowy|gotowa|poprawiona|poprawiony|zaktualizowana|rozszerzona|skrócona|bardziej|kompleksowy|kompleksowe|zestawienie|prosty|prosta|proste|pełna|pełny|proponowany|dokładny|dokładna|streszczenie|szkic|wiersz|różne|popularne|praktyczne|ogólne|alternatywne|możliwe|potencjalne)	129	3
+2	rozmowa z czatem	poniżej znajdziesz	67	2
+2	rozmowa z czatem	moja wiedza (sięga|kończy się|ogranicza się|została zaktualizowana)	5	0
+2	zwroty	(ważne|istotne|kluczowe|konieczne|niezbędne) jest(, aby|, żeby|, by| to, aby| to, by| zrozumienie| również)	250	19
+2	zwroty	pamiętaj, (że|aby|by|żeby)	221	31
+2	zwroty	kluczowe (jest|są|aspekty|elementy|punkty|czynniki|cechy|różnice|informacje|kroki|zasady|znaczenie|wnioski|funkcje|pytania|kwestie|etapy|wydarzenia|obszary|fakty|pojęcia|zalety|umiejętności|wskazówki|dla|w|do)	193	14
+2	zwroty	(jest|są|to|było|będzie|być) (kluczowe|kluczowa|kluczowy|kluczowym)	189	11
+2	zwroty	[, ]które mogą (Ci |)(pomóc|być|wpłynąć|wpływać|prowadzić|okazać się|zainteresować|mieć)	175	14
+2	zwroty	(warto|należy) [jednak |również |też |także ]pamiętać, że	171	23
+2	zwroty	(może|mogą) prowadzić do	166	9
+2	zwroty	co (czyni|sprawia|sprawiało|uczyniło) (go|ją|je|, że|ich)	165	13
+2	zwroty	(dodatkowe|praktyczne|ogólne|kluczowe|ważne) (wskazówki|uwagi|informacje|porady|opcje)	150	20
+2	zwroty	upewnij się, że	139	6
+2	zwroty	(może|mogą) (pomóc|pomagać) (w|Ci|z|zrozumieć|poprawić|zmniejszyć)	134	6
+2	zwroty	(zależy|zależą|zależeć) od (wielu|kilku|różnych|konkretnych|indywidualnych|konkretnego|kontekstu)	116	3
+2	zwroty	(odgrywa|odgrywają|odegrał|odegrała|odegrało|odegrały|odgrywać|odegrać) (kluczową|istotną|ważną|znaczącą|ogromną|zasadniczą|fundamentalną) rolę	114	12
+2	zwroty	refleksj(a|i|ę|e) nad	107	8
+2	zwroty	od (wielu|kilku|różnych) czynników	97	4
+2	zwroty	w zależności od (kontekstu|regionu|potrzeb|indywidualnych|konkretnych|konkretnego|konkretnej|wielu|wersji|specyfiki|preferencji)	96	9
+2	zwroty	co [może ](prowadzić|prowadzi) do	91	6
+2	zwroty	kluczową rolę	89	7
+2	zwroty	(może|mogą) (wpływać|wpłynąć) na	88	6
+2	zwroty	(stanowi|stanowią) (kluczowy|ważny|istotny|integralną|nieodłączny|solidną|fundament|wyzwanie|doskonały|idealne)	82	9
+2	zwroty	(warto|należy|zaleca się|zalecam|najlepiej|sugeruję|proponuję|polecam) [też |również |jednak |także ]skonsultować się	80	3
+2	zwroty	(zostaje|zostają|zostanie|pozostaje|pozostają|pozostanie) w pamięci	78	2
+2	zwroty	upewnić się, że	76	7
+2	zwroty	konkretn(e|ych|ego|ym|y|ej) (przykłady|przykładów|pytania|pytanie|potrzeby|potrzeb|potrzebach|działania|informacje|cele|kroki|zastosowania|przypadku|wymagania|wymagań|sytuacji|dane|liczby)	76	7
+2	zwroty	sprawdź, czy	75	3
+2	zwroty	(znacząc)(y|ego|ym|a|ą|e|ych|ej) (wpływ|wpływu|wzrost|wzrostu|postęp|krok|poprawa|poprawę|zmiana|zmianę|zmiany|korzyści|różnice|różnicę|wkład)	75	6
+2	zwroty	co (może|mogło|mogłoby) (wpływać|wpłynąć|pomóc|wskazywać|sugerować|skutkować|być|oznaczać|spowodować|powodować)	71	8
+2	zwroty	warto (też|również|także) (wspomnieć|dodać|zauważyć|podkreślić|zaznaczyć|pamiętać|rozważyć|zwrócić uwagę|sprawdzić)	71	10
+2	zwroty	kluczow(ych|ym|ą|ej|ego) (aspektów|aspektem|elementów|elementem|czynników|czynnikiem|punktów|krokiem|krokom|znaczenie|znaczenia|kwestii|roli|kwestią|cech)	70	5
+2	zwroty	(może|mogą) się różnić [w zależności od ]	68	4
+2	zwroty	[warto ]skonsultować się z (lekarzem|prawnikiem|specjalistą|ekspertem|doradcą|dietetykiem|profesjonalistą|lokalnymi|psychologiem|farmaceutą|fizjoterapeutą|producentem|odpowiednim)	63	5
+2	zwroty	dlatego (ważne jest|zawsze warto|tak ważne)	57	5
+2	zwroty	aby upewnić się	51	4
+2	zwroty	(zacznij|zaczynaj|rozpocznij) od	50	4
+2	zwroty	zawsze warto	50	3
+2	zwroty	koncentrując się na	46	2
+2	zwroty	pamiętaj (też|również|jednak|także), (że|aby|by)	41	3
+2	zwroty	przed podjęciem (decyzji|jakichkolwiek|ostatecznej)	39	3
+2	zwroty	[indywidualnych ]potrzeb i (preferencji|możliwości|oczekiwań|celów|wymagań)	32	3
+2	zwroty	skupiając się na	31	2
+2	zwroty	(unikaln)(y|a|e|ego|ej|ych|ym|ą) (wyzwania|wyzwań|możliwości|cechy|cech|połączenie|podejście|styl|sposób|smak|charakter|atmosfera|atmosferę|perspektywa|perspektywę|spojrzenie|właściwości)	31	2
+2	zwroty	(trwał|niezatart|głębok)(y|e|i|ie|ego) (ślad|wpływ|piętno)	25	3
+2	zwroty	(minimalizuje|minimalizują|zminimalizować|minimalizować|minimalizując) (ryzyko|straty|wpływ|koszty|negatywny)	25	2
+2	zwroty	wymaga (czasu|cierpliwości|przemyślanego|staranności|indywidualnego|holistycznego|kompleksowego|strategicznego|zrozumienia|uwzględnienia)	23	2
+2	zwroty	(jeśli to możliwe|jeśli to konieczne)	19	2
+2	zwroty	z naciskiem na	17	1
+2	zwroty	swoje unikalne	16	0
+2	zwroty	nie ma jedn(ej|ego|oznacznej|oznacznego|ak jednej) (uniwersalnej|uniwersalnego|właściwej|odpowiedzi|prostej|idealnego|najlepszego|poprawnej|słusznej|rozwiązania)	16	1
+2	zwroty	(holistyczn|kompleksow|wieloaspektow|zrównoważon)(e|ego|ym) podejści(e|a|u|em)	16	1
+2	zwroty	(świadom)(e|a|ą|ej|ych|y|ego) (decyzje|decyzja|decyzję|decyzji|wybór|wyboru|wybory)	13	1
+2	zwroty	(otwiera|otwierają|otwierając|otworzyło|otworzyła|otworzył|otwierać) [przed (nami|tobą|nim|nią) ][drzwi do ](nowe|nowych) (możliwości|drzwi|perspektywy|horyzonty)	12	0
+2	zwroty	(wyzwania|wyzwań|wyzwaniom|wyzwaniami) i (możliwości|możliwościami|szanse|problemy|sukcesy|ograniczenia)	10	0
+2	zwroty	(inspiruje|inspirują|inspirować|zachęca|zachęcają|zachęcać) do (refleksji|działania|dyskusji|zastanowienia|interakcji|myślenia|odkrywania)	7	0
+2	zwroty	z (dbałością|troską) o (każdy|najmniejszy|każdy najmniejszy) (detal|szczegół)	6	0
+2	zwroty	eksperymentuj z	6	0
+2	zwroty	(interaktywn|angażując)(e|y|a|ych|ą|ego) (treści|elementy|narzędzia|doświadczenie|sposób|materiały|historię|historie|quizy)	5	0
+2	łączniki z przecinkiem	dodatkowo,	213	18
+2	łączniki z przecinkiem	podsumowując(,|:|)	203	22
+2	łączniki z przecinkiem	ponadto,	192	22
+2	łączniki z przecinkiem	jednakże,	183	5
+2	łączniki z przecinkiem	w sumie,	101	1
+2	łączniki z przecinkiem	na przykład,	91	9
+2	łączniki z przecinkiem	mimo to,	63	4
+2	łączniki z przecinkiem	ostatecznie,	57	3
+2	łączniki z przecinkiem	w końcu,	54	4
+2	łączniki z przecinkiem	zamiast tego,	43	1
+2	łączniki z przecinkiem	ogólnie rzecz biorąc	40	4
+2	łączniki z przecinkiem	w tym kontekście,	12	1
+2	imiesłowy	, (podkreślając|ukazując|symbolizując|odzwierciedlając|sugerując|wskazując|pokazując|ilustrując)	142	18
+2	imiesłowy	, podkreślając	59	5
+2	imiesłowy	, oferując	49	5
+2	imiesłowy	, koncentrując się	46	2
+2	imiesłowy	, (prowadząc|przyczyniając się|dążąc) do	41	2
+2	imiesłowy	, zmuszając	30	2
+2	imiesłowy	, łącząc	27	3
+2	imiesłowy	pozostawiając po sobie	16	0
+2	schematy	to nie tylko … , (ale|to|lecz)	152	21
+2	schematy	więcej niż tylko	40	3
+2	schematy	dlaczego to (ważne|działa|jest ważne|takie ważne|ma znaczenie|istotne|problem|takie trudne)(?|:)	14	0
+2	schematy	zamiast … , (spróbuj|skup się|postaw|zacznij|lepiej)	8	1
+2	schematy	to nie … – to	7	1
+2	schematy	to nie tylko … – to	4	0
+2	kalki z angielskiego	empati(a|i|ę|ą) i (zrozumienie|zrozumienia|zrozumieniem|szacunek|wsparcie|cierpliwość)	12	0
+2	kalki z angielskiego	(ostateczny|kompletny|kompleksowy) przewodnik	5	0
+2	opisy i recenzje	to [jest ](film|książka|serial|produkcja|dzieło|kino|gra|miejsce|hotel|produkt|powieść|historia|lektura|opowieść|pozycja|obraz|spektakl), (który|która|które)	223	6
+2	opisy i recenzje	(każdemu|każdego|wszystkim|wszystkich|tych|osób|osobom|tym|miłośników|fanów), (kto|którzy|które) (szuka|szukają|chce|chcą|ceni|cenią|lubi|lubią|pragnie|pragną|potrzebuje|potrzebują)	189	24
+2	opisy i recenzje	(znaczący|istotny|ogromny|pozytywny|negatywny|kluczowy|głęboki) wpływ na	125	13
+2	opisy i recenzje	(pełen|pełna|pełne|pełnym|pełną) (pasji|emocji|humoru|energii|tajemnic|uroku|ciepła|napięcia|życia|niespodzianek|wyzwań|akcji|zwrotów)	95	11
+2	opisy i recenzje	(zmusza|zmuszają|zmuszając|skłania|skłaniają|skłaniając|zachęca|zachęcają|zachęcając|prowokuje|prowokują) do (refleksji|myślenia|zastanowienia|przemyśleń|dyskusji)	92	3
+2	opisy i recenzje	to [także |również |przede wszystkim ]prawdziw(a|y|e)	87	12
+2	opisy i recenzje	(jest|był|była|są|byli) również (aktywnym|aktywną|ważnym|ważną|znany|znana|istotnym|członkiem)	84	1
+2	opisy i recenzje	(rozpoczął|rozpoczęła|kontynuował|kontynuowała) swoją (karierę|działalność|edukację|przygodę|pracę)	81	3
+2	opisy i recenzje	[znaczący |istotny |ogromny |duży |wielki ]wkład w	77	4
+2	opisy i recenzje	(który|która|które) z pewnością	76	6
+2	opisy i recenzje	długo po (zakończeniu|seansie|przeczytaniu|wyjściu|projekcji|zamknięciu|napisach|powrocie)	76	0
+2	opisy i recenzje	muszę przyznać, że	72	9
+2	opisy i recenzje	(bogat|fascynując|wciągając|poruszając|inspirując|urzekając|niezapomnian)(a|ą|e|y|ej|ym|i) (historia|historię|historii|opowieść|podróż|świat|fabuła|fabułę|doświadczenie|wrażenia|przygoda|przygodę|lektura|obraz)	72	8
+2	opisy i recenzje	(przyjazn|pomocn|uprzejm)(y|a|e) i (przyjazn|pomocn|uprzejm|profesjonaln)(y|a|e)	58	1
+2	opisy i recenzje	z pewnością (zasługuje|zasługują|zadowoli|zostanie|zainteresuje|przypadnie|warto|zachwyci|docenią|spełni)	55	6
+2	opisy i recenzje	zasługuj(e|ą) na (uwagę|uznanie|pochwałę|szczególną)	48	4
+2	opisy i recenzje	łącz(y|ąc) [w sobie ](elementy|tradycję|tradycyjne|humor|nowoczesność|funkcjonalność)	48	3
+2	opisy i recenzje	(umiejętnie|zręcznie|mistrzowsko|doskonale|perfekcyjnie) (łączy|łącząc|balansuje|oddaje|buduje|prowadzi|wykorzystuje|ukazuje|przeplata)	47	1
+2	opisy i recenzje	zwrotów akcji	43	2
+2	opisy i recenzje	wkład w (rozwój|kulturę|historię|naukę)	41	1
+2	opisy i recenzje	(wyzwania|wyzwań) związan(e|ych) z	41	1
+2	opisy i recenzje	(trwał|niezatart)(y|e|ego) (ślad|wrażenie|piętno|śladu)	36	1
+2	opisy i recenzje	prawdziw(a|ą|y|ym) (uczta|ucztę|gratka|gratkę|perełka|perełkę|przyjemność|arcydzieło|skarb|strzał)	34	2
+2	opisy i recenzje	dowód na to, że	32	2
+2	opisy i recenzje	, szczególnie w (kontekście|przypadku|okresie)	27	3
+2	opisy i recenzje	(szczególny|duży|silny|ogromny) nacisk (na|położono)	26	3
+2	opisy i recenzje	, zawsze gotow(y|a|e|i)	24	0
+2	opisy i recenzje	lepszego zrozumienia	20	0
+2	opisy i recenzje	(odznaczał|wyróżnia|wyróżniał|wyróżniają|charakteryzuje|charakteryzował) się (niezwykłą|unikalnym|wyjątkow|wysoką|wyjątkowym|wyjątkową|swoim|bogatym|bogatą)	19	2
+2	opisy i recenzje	z niezwykłą (precyzją|dbałością|wrażliwością|starannością|lekkością|energią)	13	1
+2	opisy i recenzje	głębsze zrozumienie	7	0
+1	zwroty	(przyczynia|przyczyniają|przyczynić|przyczyniło|przyczyniła|przyczynił|przyczyniły) się do	188	36
+1	zwroty	warto (zauważyć|podkreślić|zaznaczyć|wspomnieć|dodać), że	112	21
+1	zwroty	krok po kroku	103	17
+1	zwroty	indywidualn(ych|e|ymi) (potrzeb|potrzeby|preferencji|preferencje|potrzebami|predyspozycji|celów|czynników)	75	15
+1	zwroty	należy (podkreślić|zauważyć|zaznaczyć|pamiętać), że	74	17
+1	zwroty	(unikaln|unikatow|niepowtarzaln|wyjątkow)(y|a|e|ego|ej|ych|ym|ą|ymi) (doświadczenie|doświadczenia|doświadczeń|cechy|wyzwania|możliwości|charakter|perspektywę|perspektywy|właściwości|smak|styl|atmosferę|połączenie|sposób|podejście)	51	13
+1	zwroty	potencjaln(e|ych|ymi|ym|ą|y) (problemy|problemów|ryzyko|ryzyka|zagrożenia|zagrożeń|korzyści|konsekwencje|konsekwencji|przyczyny|przyczyn|klientów|błędy|błędów|wyzwania)	50	8
+1	zwroty	ma (kluczowe|istotne|fundamentalne|ogromne|zasadnicze|strategiczne) znaczenie	37	5
+1	zwroty	(dbałość|dbałością|dbałości|troska|troską) o (detale|szczegóły|każdy detal|każdy szczegół|najmniejszy detal|najmniejszy szczegół|jakość)	37	6
+1	zwroty	(efektywn|skuteczn)(e|ego|ym|a|ą|ej) (zarządzanie|zarządzania|wykorzystanie|komunikacja|komunikację|komunikacji|narzędzie|strategia|strategie|planowanie|planowania)	34	4
+1	zwroty	(niezapomnian)(e|ych|a|ą|ego|y) (wrażenia|wrażeń|chwile|chwil|doświadczenie|doświadczenia|przeżycie|przeżycia|przygoda|przygodę|podróż)	30	5
+1	zwroty	(stawiać|stawia|stawiają|stawić) czoła	26	5
+1	zwroty	(buduje|budują|zbudować|budować|budowanie|budowania|wzmacnia|wzmocnić) (zaufanie|zaufania|relacje|relacji|więzi|świadomość|poczucie|społeczność|autorytet|pewność siebie)	25	4
+1	zwroty	zwrócić [szczególną ]uwagę na (fakt|to), że	21	2
+1	zwroty	(zanurz|zanurzmy|zanurzyć|zagłęb|zagłębmy|zagłębić|zagłębia) się w	18	3
+1	zwroty	(wszystko to|to wszystko) (pokazuje|dowodzi|potwierdza|sprawia), że	18	3
+1	zwroty	ma swoje (wady|zalety|plusy|mocne|unikalne)	17	3
+1	zwroty	możliwe (przyczyny|rozwiązania|powody|konsekwencje|interpretacje|scenariusze)	17	2
+1	zwroty	(wyzwań|wyzwania|problemów), (takich jak|takie jak|z którymi|przed którymi)	16	2
+1	zwroty	to, co (działa|sprawia|czyni|najważniejsze|naprawdę|wyróżnia)	14	2
+1	zwroty	głębsze(go|) (zrozumienie|zrozumienia|znaczenie|znaczenia)	13	1
+1	zwroty	potężn(e|ym|ego|ych) narzędzi(e|em|a|ami)	12	1
+1	zwroty	w świecie (pełnym|zdominowanym przez|przepełnionym)	10	1
+1	zwroty	(symbolizuje|symbolizują|symbolizując|odzwierciedla|odzwierciedlają|odzwierciedlając) (jej|jego|ich|dążenie|złożoność|siłę|potrzebę|zmiany|harmonię|jedność|ducha)	9	1
+1	zwroty	w erze (cyfrowej|informacji|sztucznej inteligencji)	4	0
+1	zwroty	nie bój się (pytać|prosić|eksperymentować|popełniać|próbować|zmian)	4	0
+1	zwroty	w obliczu (rosnąc|narastając|współczesn|now|liczn|t)(ych|ej|ego) (wyzwań|trudności|zagrożeń|potrzeb|zmian|oczekiwań)	3	0
+1	łączniki z przecinkiem	w związku z tym,	68	11
+1	łączniki z przecinkiem	niemniej jednak	49	12
+1	łączniki z przecinkiem	w skrócie(:|,)	16	2
+1	łączniki z przecinkiem	w efekcie,	12	2
+1	łączniki z przecinkiem	w rezultacie,	11	1
+1	łączniki z przecinkiem	w dzisiejszych czasach,	9	2
+1	imiesłowy	, (tworząc|budując|kształtując|kreując)	155	28
+1	imiesłowy	, (oferując|zapewniając|umożliwiając|ułatwiając|gwarantując)	108	23
+1	imiesłowy	, (uwzględniając|biorąc pod uwagę|włączając|obejmując)	101	18
+1	imiesłowy	, zachowując	31	4
+1	imiesłowy	, skupiając się	30	3
+1	imiesłowy	, (inspirując|zachęcając|motywując|angażując)	23	4
+1	imiesłowy	, unikając	11	1
+1	imiesłowy	, (jednocześnie|tym samym) (zachowując|zapewniając|dbając|minimalizując|oferując|zwiększając|unikając|tworząc|zmniejszając|wzmacniając|poprawiając|ograniczając|budując)	10	2
+1	imiesłowy	, promując	10	1
+1	schematy	to nie … , (to|tylko|ale|lecz)	266	42
+1	schematy	(jest|to) (jednym|jedną|jedno) z (najważniejszych|najbardziej|kluczowych|najpopularniejszych|najlepszych|najczęstszych)	89	13
+1	schematy	to nie … . to	75	11
+1	schematy	to nie jest … . to	24	4
+1	schematy	wyobraź sobie	18	4
+1	schematy	nie chodzi [tylko |tu ]o … , (ale|tylko|lecz) o	11	2
+1	schematy	zamiast … , (warto|lepiej|spróbuj|postaw na|skup się na)	8	1
+1	kalki z angielskiego	(eksplorować|eksploruje|eksploruj|eksplorując|eksploracja|eksplorację|eksploracji|eksplorowanie)	31	6
+1	kalki z angielskiego	transparentn(ość|ości|y|e|a|ą)	28	6
+1	kalki z angielskiego	(responsywn|intuicyjn)(y|a|e|ego|ość) (interfejs|design|projekt|obsługa|nawigacja|w obsłudze)	7	1
+1	kalki z angielskiego	(rezonuje|rezonują|rezonować|rezonował|rezonowała)	6	0
+1	opisy i recenzje	(jest|będzie|to) idealn(ym|ą|y|a|e) (wyborem|wybór|miejscem|miejsce|rozwiązaniem|rozwiązanie|opcją|opcja)	52	12
+1	opisy i recenzje	(ukazuje|ukazując|ukazują|porusza|porusza też|eksploruje) (tematy|złożoność|problemy|trudne|ludzkie|różnorodność|zmagania|losy)	12	1
