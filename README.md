@@ -3,8 +3,8 @@
 Czcionka, która w polskich tekstach zakreśla zwroty typowe dla AI.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="demo/podglad-ciemny.png">
-  <img alt="Tekst z zakreślonymi zwrotami: czerwone, żółte i niebieskie" src="demo/podglad-jasny.png">
+  <source media="(prefers-color-scheme: dark)" srcset="strona/podglad-ciemny.png">
+  <img alt="Tekst z zakreślonymi zwrotami: czerwone, żółte i niebieskie" src="strona/podglad-jasny.png">
 </picture>
 
 Czcionka może mieć w sobie reguły, które podmieniają litery, gdy stoją w określonej kolejności. Tutaj podmieniają je na takie same, tylko z kolorem w tle. Dlatego nie trzeba instalować wtyczki ani wysyłać tekstu na serwer.
@@ -19,7 +19,7 @@ Kolor to podpowiedź, co przeczytać jeszcze raz. Nie jest dowodem, że tekst na
 
 ## Jak używać
 
-**Bez instalacji:** pobierz repozytorium, otwórz `demo/index.html` w przeglądarce i wklej tekst. Po najechaniu na zwrot widać, jak często używają go AI i ludzie.
+**Bez instalacji:** wejdź na [julekwinn.github.io/wodolej](https://julekwinn.github.io/wodolej/) i wklej tekst. Zostaje w przeglądarce, nic nie jest wysyłane. Po najechaniu na zwrot widać, jak często używają go AI i ludzie.
 
 **W innych programach:** otwórz [Wodolej-Regular.ttf](fonts/Wodolej-Regular.ttf), kliknij „Zainstaluj” i wybierz dla tekstu czcionkę Wodolej.
 
@@ -85,7 +85,7 @@ Najczęściej zdradzają je zostawione gwiazdki i miejsca do uzupełnienia, na p
 
 ### Cały tekst
 
-Po polsku AI częściej niż ludzie pisze zdania podobnej długości i stawia przecinek zaraz na początku („Dodatkowo,”). Czcionka nie policzy długości zdań, robi to strona `demo/index.html`.
+Po polsku AI częściej niż ludzie pisze zdania podobnej długości i stawia przecinek zaraz na początku („Dodatkowo,”). Tego czcionka nie pokaże, bo nie umie liczyć długości zdań.
 
 Badania, z których korzystaliśmy: [Śmigiel](https://aclanthology.org/2026.lrec-1.828/) i [PolEval 2025](https://aclanthology.org/2025.poleval-main.2/) (wykrywanie AI po polsku), [Milička i in.](https://arxiv.org/abs/2509.10179) (styl modeli po czesku i angielsku), [Reinhart i in.](https://arxiv.org/abs/2410.16107) (gramatyka modeli po angielsku).
 

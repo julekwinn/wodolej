@@ -1,6 +1,6 @@
 """Buduje czcionkę Wodolej: Space Grotesk, który sam zakreśla typowe zwroty AI.
 
-    python sources/build.py        → fonts/Wodolej-Regular.ttf i .woff2, demo/zwroty.js
+    python sources/build.py        → fonts/Wodolej-Regular.ttf i .woff2, strona/zwroty.js
 
 Cała robota dzieje się w funkcji OpenType `calt` (alternatywy kontekstowe):
 
@@ -480,7 +480,7 @@ def zapisz(c):
 
 
 def dane_strony(wpisy):
-    """demo/zwroty.js: te same zwroty jako wyrażenia regularne dla strony."""
+    """strona/zwroty.js: te same zwroty jako wyrażenia regularne dla strony."""
     s = Szukacz(wpisy)
     wpisy = sorted(wpisy, key=lambda w: -w.poziom)
     dane = {
@@ -489,7 +489,7 @@ def dane_strony(wpisy):
         "wpisy": [[w.poziom, w.grupa, w.zwrot, w.ai, w.ludzie, *map(regex, w.czesci)] for w in wpisy],
     }
     tekst = json.dumps(dane, ensure_ascii=False, separators=(",", ":")).replace("\u00a0", "\\u00a0").replace("\u202f", "\\u202f")
-    (KATALOG.parent / "demo" / "zwroty.js").write_text(f"globalThis.ZWROTY = {tekst};\n", encoding="utf-8", newline="\n")
+    (KATALOG.parent / "strona" / "zwroty.js").write_text(f"globalThis.ZWROTY = {tekst};\n", encoding="utf-8", newline="\n")
 
 
 def rekordy(podtabela):

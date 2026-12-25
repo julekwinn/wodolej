@@ -12,5 +12,5 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python sources/build.py
       - name: Pliki w repozytorium zgadzają się z listą
-        run: git diff --exit-code -- fonts/Wodolej-Regular.ttf demo/zwroty.js
+        run: git diff --exit-code -- fonts/Wodolej-Regular.ttf strona/zwroty.js
       - run: python -m pytest -q

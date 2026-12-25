@@ -13,7 +13,7 @@ Lazy, not negligent: trust-boundary validation, data-loss handling, security, an
 ## Wodolej
 
 - Teksty i nazwy w kodzie po polsku, prostym językiem. Commity po angielsku, bez stopki współautora AI.
-- `sources/zwroty.tsv` to jedyne źródło prawdy. `fonts/` i `demo/zwroty.js` tworzy `sources/build.py`, więc nie poprawiasz ich ręcznie, tylko budujesz i commitujesz razem z listą.
+- `sources/zwroty.tsv` to jedyne źródło prawdy. `fonts/` i `strona/zwroty.js` tworzy `sources/build.py`, więc nie poprawiasz ich ręcznie, tylko budujesz i commitujesz razem z listą.
 - Zwrot trafia na listę, gdy ma policzoną częstość u AI i u ludzi. Czerwony: ostrożny iloraz co najmniej 15 i u ludzi najwyżej 2 na milion słów, żółty od 6, niebieski od 3. Przeczucie nie wystarcza: „nie tylko…, ale także” wypadło, bo ludzie używają go prawie tak samo często.
 - Zbiór B Śmigla i `tests/nowe-modele.jsonl` służą tylko do testu. Nie dobierasz do nich zwrotów ani poziomów.
 - Po zmianie: `python sources/build.py`, `python -m pytest`, `python tests/benchmark.py` i nowe liczby w README.

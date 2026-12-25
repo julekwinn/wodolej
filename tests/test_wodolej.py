@@ -117,7 +117,7 @@ def test_kazdy_zwrot_ma_kolor():
 def test_strona_zaznacza_to_samo_co_lista():
     teksty = W_ZDANIU + SCHEMATY + NOWE
     kod = """
-        require("./demo/zwroty.js"); require("./demo/szukacz.js");
+        require("./strona/zwroty.js"); require("./strona/szukacz.js");
         const teksty = JSON.parse(require("fs").readFileSync(0, "utf8"));
         console.log(JSON.stringify(teksty.map((t) => szukaj(t).map((z) => [z.start, z.koniec, z.wpis.zwrot]))));
     """
